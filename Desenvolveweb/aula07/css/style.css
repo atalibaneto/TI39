@@ -21,6 +21,7 @@ h1 {
 h2 {
     padding-bottom: 15px;
 }
+/* ###### BARRA DE NAVEGAÇÃO ###### */
 nav ul {
     list-style: none;
     padding: 14px 20px;
@@ -46,7 +47,50 @@ section {
 section article p {
     padding: 5px 0;
 }
+/* ###### RODAPÉ ###### */
 footer {
     padding: 30px;
     text-align: center;
+}
+/* ###### LISTA CUIDADOS ###### */
+.lista {
+    padding: 0 0 0 40px;
+}
+li::marker {
+    font-weight: bold;
+}
+/* ###### PRODUTOS ###### */
+.produto {
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+}
+.produto h2 {
+    color: #0E6856;
+}
+.produto p {
+    margin: 5px 0;
+}
+.preco {
+    color: coral;
+    font-weight: bold;
+}
+/* ###### CONTATO ###### */
+label {
+    color: #0E6856;
+    font-weight: bold;
+}
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #CCC;
+}
+input[type="submit"] {
+    background-color: coral;
+    color: #FFF;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
 }
