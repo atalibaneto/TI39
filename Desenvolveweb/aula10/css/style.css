@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --cor-texto: #1E293B;
+    --cor-fundo-body: #F8FAFC;
+    --cor-fundo-tabela-alternado: #F1F5F9;
+    --cor-fundo-tabela-hover: #DBEAFE;
+    --cor-branco: #FFF;
+    --cor-primaria: #2563EB;
+    --cor-primaria-escura: #1E40AF;
+    --cor-borda: #CBD5E1;
+    --cor-status-aprovado: #DCFCE7;
+    --cor-texto-verde: #166534;
+    --cor-status-reprovado: #FEE2E2;
+    --cor-texto-vermelho: #991B1B;
+    --cor-fundo-tabela-footer: #E2E8F0;
+    --raio: 8px;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: var(--cor-texto);
+    background: var(--cor-fundo-body);
+    padding: clamp(1rem, 3vw, 2rem);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--cor-branco);
+    font-size: clamp(0.85rem, 1.5vw, 1rem);
+}
+caption {
+    caption-side: top;
+    text-align: left;
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    background: var(--cor-primaria);
+    color: var(--cor-branco);
+    border-radius: var(--raio) var(--raio) 0 0;
+}
+th, td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--cor-borda);
+}
+thead th {
+    background: var(--cor-primaria-escura);
+    color: var(--cor-branco);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    font-size: 0.85em;
+}
+/* Linhas zebradas usadas :nth-child */
+tbody tr:nth-child(even) {
+    background: var(--cor-fundo-tabela-alternado);
+
+}
+tbody tr:hover {
+    background: var(--cor-fundo-tabela-hover);
+    transition: background 0.2s ease;
+}
+.status {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.8em;
+    font-weight: 600;
+}
+.status.aprovado {
+    background: var(--cor-status-aprovado);
+    color: var(--cor-texto-verde);
+}
+.status.reprovado {
+    background: var(--cor-status-reprovado);
+    color: var(--cor-texto-vermelho);
+}
+tfoot td {
+    font-weight: 700;
+    background: var(--cor-fundo-tabela-footer);
+}
